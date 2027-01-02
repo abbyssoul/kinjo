@@ -56,7 +56,7 @@ jobs:
           fi
 
       - name: Install cargo-edit
-        uses: taiki-e/cache-cargo-install-action@9ee83daaa7b96a6fab930949ecf1122bba04a389 # v3
+        uses: taiki-e/cache-cargo-install-action@ff732f58f8cb7e73ed886cac63425e7da167a519 # v3
         with:
           tool: cargo-edit@0.13.13
 

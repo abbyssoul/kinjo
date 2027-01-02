@@ -167,7 +167,7 @@ jobs:
         uses: ./.github/actions/setup
 
       - name: Install pinned SBOM generator
-        uses: taiki-e/cache-cargo-install-action@9ee83daaa7b96a6fab930949ecf1122bba04a389 # v3
+        uses: taiki-e/cache-cargo-install-action@ff732f58f8cb7e73ed886cac63425e7da167a519 # v3
         with:
           tool: cargo-cyclonedx@0.5.9
 
